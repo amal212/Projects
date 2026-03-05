@@ -1,0 +1,529 @@
+/* ============================================================
+   ADMIN USERS — Steel Blue Palette
+   Primary Dark:   #2d4f6c
+   Medium:         #6a9cbd
+   Light Accent:   #93c4e5
+   Background:     #f0f5ee
+   ============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+.admin-users-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 4rem;
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    background: #f0f5ee;
+    min-height: 100vh;
+    color: #1e3044;
+}
+
+/* ── HEADER ── */
+.admin-header {
+    margin-bottom: 2rem;
+    padding: 2rem 2.5rem;
+    border-radius: 1.5rem;
+    background: linear-gradient(135deg, #2d4f6c 0%, #3a6585 55%, #6a9cbd 100%);
+    color: white;
+    box-shadow: 0 10px 40px rgba(45, 79, 108, 0.4);
+    position: relative;
+    overflow: hidden;
+}
+
+.admin-header::before {
+    content: '';
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 200px;
+    height: 200px;
+    background: rgba(147, 196, 229, 0.18);
+    border-radius: 50%;
+}
+
+.admin-header h1 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin: 0;
+    color: #ffffff;
+    letter-spacing: -0.5px;
+    position: relative;
+    z-index: 1;
+}
+
+.admin-subtitle {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.75);
+    margin: 0.3rem 0 0;
+    position: relative;
+    z-index: 1;
+}
+
+/* ── ALERTS ── */
+.alert {
+    padding: 1rem 1.5rem;
+    border-radius: 0.875rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: slideIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-14px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.alert-success {
+    background: linear-gradient(135deg, #e8f4fc, #d4e8f5);
+    color: #2d4f6c;
+    border-left: 5px solid #6a9cbd;
+    box-shadow: 0 4px 16px rgba(45, 79, 108, 0.15);
+}
+
+.alert-error {
+    background: linear-gradient(135deg, #fee2e2, #fecaca);
+    color: #7f1d1d;
+    border-left: 5px solid #ef4444;
+    box-shadow: 0 4px 16px rgba(239, 68, 68, 0.2);
+}
+
+.alert-close {
+    background: none;
+    border: none;
+    font-size: 1.4rem;
+    cursor: pointer;
+    color: inherit;
+    opacity: 0.65;
+    transition: opacity 0.2s;
+    line-height: 1;
+}
+
+.alert-close:hover {
+    opacity: 1;
+}
+
+/* ── FORM SECTION ── */
+.form-section {
+    background: white;
+    padding: 2rem 2.5rem;
+    border-radius: 1.25rem;
+    box-shadow: 0 4px 24px rgba(45, 79, 108, 0.1);
+    margin-bottom: 2rem;
+    border: 2px solid #d4e8f5;
+    position: relative;
+    overflow: hidden;
+}
+
+.form-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #2d4f6c, #6a9cbd, #93c4e5, #6a9cbd, #2d4f6c);
+}
+
+.form-section h2 {
+    font-size: 1.1rem;
+    font-weight: 800;
+    margin: 0 0 1.5rem;
+    color: #2d4f6c;
+}
+
+.assign-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: flex-end;
+}
+
+.form-group {
+    flex: 1;
+    min-width: 200px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: 700;
+    font-size: 0.78rem;
+    color: #3a6585;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.form-input,
+.form-select {
+    padding: 0.7rem 1rem;
+    border: 2px solid #d4e8f5;
+    border-radius: 0.75rem;
+    font-family: inherit;
+    font-size: 0.875rem;
+    background: #f4f9fd;
+    color: #1e3044;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.form-input:focus,
+.form-select:focus {
+    outline: none;
+    border-color: #6a9cbd;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(106, 156, 189, 0.15);
+}
+
+.role-description {
+    display: block;
+    font-size: 0.72rem;
+    color: #93c4e5;
+    margin-top: 0.3rem;
+    font-weight: 500;
+}
+
+/* ── BUTTONS ── */
+.btn-primary {
+    padding: 0.75rem 2rem;
+    background: linear-gradient(135deg, #2d4f6c, #6a9cbd);
+    color: white;
+    border: none;
+    border-radius: 0.75rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.25s;
+    font-size: 0.9rem;
+    font-family: inherit;
+    box-shadow: 0 4px 16px rgba(45, 79, 108, 0.45);
+    white-space: nowrap;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 26px rgba(45, 79, 108, 0.55);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+.btn-primary:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.btn-danger {
+    padding: 0.6rem 1.1rem;
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    color: white;
+    border: none;
+    border-radius: 0.65rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 0.82rem;
+    font-family: inherit;
+    box-shadow: 0 3px 10px rgba(239, 68, 68, 0.3);
+}
+
+.btn-danger:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(239, 68, 68, 0.45);
+}
+
+.btn-danger:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* ── USERS SECTION ── */
+.users-section {
+    background: white;
+    padding: 2rem 2.5rem;
+    border-radius: 1.25rem;
+    box-shadow: 0 4px 20px rgba(45, 79, 108, 0.08);
+    margin-bottom: 2rem;
+    border: 2px solid #d4e8f5;
+}
+
+.users-section h2 {
+    font-size: 1.1rem;
+    font-weight: 800;
+    margin: 0 0 1.5rem;
+    color: #2d4f6c;
+}
+
+.empty-state {
+    padding: 2.5rem;
+    text-align: center;
+    color: #93c4e5;
+    font-size: 0.9rem;
+}
+
+/* ── USERS GRID ── */
+.users-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 1.5rem;
+}
+
+.user-card {
+    border: 2px solid #d4e8f5;
+    border-radius: 1.25rem;
+    padding: 1.5rem;
+    transition: all 0.3s;
+    background: #f4f9fd;
+    position: relative;
+    overflow: hidden;
+}
+
+.user-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #2d4f6c, #6a9cbd, #93c4e5);
+    opacity: 0;
+    transition: opacity 0.25s;
+}
+
+.user-card:hover {
+    border-color: #6a9cbd;
+    background: white;
+    transform: translateY(-4px);
+    box-shadow: 0 16px 40px rgba(45, 79, 108, 0.15);
+}
+
+.user-card:hover::before {
+    opacity: 1;
+}
+
+.user-info {
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.75rem;
+}
+
+.user-email {
+    font-weight: 600;
+    color: #1e3044;
+    word-break: break-all;
+    flex: 1;
+    font-size: 0.88rem;
+    line-height: 1.4;
+}
+
+/* ── ROLE BADGES ── */
+.role-badge {
+    display: inline-block;
+    padding: 0.3rem 0.85rem;
+    border-radius: 2rem;
+    color: white;
+    font-weight: 700;
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+    box-shadow: 0 2px 8px rgba(45, 79, 108, 0.25);
+}
+
+.role-description-box {
+    font-size: 0.8rem;
+    color: #6a9cbd;
+    margin-bottom: 1rem;
+    padding: 0.75rem 1rem;
+    background: #e8f4fc;
+    border-radius: 0.75rem;
+    border-left: 4px solid #93c4e5;
+    font-weight: 500;
+}
+
+.user-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.role-select {
+    padding: 0.55rem 0.75rem;
+    border: 2px solid #d4e8f5;
+    border-radius: 0.65rem;
+    font-family: inherit;
+    font-size: 0.82rem;
+    background: white;
+    color: #1e3044;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s;
+    width: 100%;
+}
+
+.role-select:focus {
+    outline: none;
+    border-color: #6a9cbd;
+    box-shadow: 0 0 0 3px rgba(106, 156, 189, 0.15);
+}
+
+.current-user-badge {
+    padding: 0.55rem 1rem;
+    background: linear-gradient(135deg, #e8f4fc, #d4e8f5);
+    color: #2d4f6c;
+    border: 2px solid #93c4e5;
+    border-radius: 0.65rem;
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* ── ROLE GUIDE ── */
+.role-guide {
+    background: white;
+    padding: 2rem 2.5rem;
+    border-radius: 1.25rem;
+    box-shadow: 0 4px 20px rgba(45, 79, 108, 0.06);
+    border: 2px solid #d4e8f5;
+}
+
+.role-guide h2 {
+    font-size: 1.1rem;
+    font-weight: 800;
+    margin: 0 0 1.5rem;
+    color: #2d4f6c;
+}
+
+.guide-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+}
+
+.guide-card {
+    border: 2px solid #d4e8f5;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    background: #f4f9fd;
+    transition: all 0.2s;
+}
+
+.guide-card:hover {
+    border-color: #93c4e5;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(45, 79, 108, 0.12);
+    background: white;
+}
+
+.guide-card:nth-child(1) {
+    border-top: 3px solid #2d4f6c;
+}
+
+.guide-card:nth-child(2) {
+    border-top: 3px solid #3a6585;
+}
+
+.guide-card:nth-child(3) {
+    border-top: 3px solid #6a9cbd;
+}
+
+.guide-card:nth-child(4) {
+    border-top: 3px solid #93c4e5;
+}
+
+.guide-card h3 {
+    margin: 0 0 1rem;
+    font-size: 0.92rem;
+    font-weight: 800;
+    color: #2d4f6c;
+}
+
+.permissions-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+}
+
+.permissions-list li {
+    font-size: 0.82rem;
+    color: #4d718f;
+    padding-left: 1.5rem;
+    position: relative;
+    font-weight: 500;
+}
+
+.permissions-list li:before {
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+    .admin-users-page {
+        padding: 1rem;
+    }
+
+    .admin-header {
+        padding: 1.5rem;
+    }
+
+    .admin-header h1 {
+        font-size: 1.6rem;
+    }
+
+    .form-section,
+    .users-section,
+    .role-guide {
+        padding: 1.25rem 1.5rem;
+    }
+
+    .assign-form {
+        flex-direction: column;
+    }
+
+    .form-group {
+        min-width: 100%;
+    }
+
+    .users-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .guide-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .user-info {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .admin-header h1 {
+        font-size: 1.4rem;
+    }
+
+    .form-section,
+    .users-section,
+    .role-guide {
+        padding: 1rem;
+    }
+}

@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --brand-primary: #1a56db;
+  --brand-primary-dark: #1e3a8a;
+  --brand-primary-light: #3b82f6;
+  --brand-secondary: #0d9488;
+  --brand-dark: #0a1628;
+  --brand-bg: #f5f8ff;
+  --brand-text: #1e1e1e;
+}
+
+@layer base {
+  body {
+    @apply antialiased;
+    font-family: 'Inter', sans-serif;
+    background-color: var(--brand-bg);
+    color: var(--brand-text);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+@layer utilities {
+  .brand-primary {
+    color: var(--brand-primary);
+  }
+
+  .bg-brand-primary {
+    background-color: var(--brand-primary);
+  }
+
+  .border-brand-primary {
+    border-color: var(--brand-primary);
+  }
+
+  .seat-notch::before,
+  .seat-notch::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: var(--brand-bg);
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .seat-notch::before {
+    left: -10px;
+  }
+
+  .seat-notch::after {
+    right: -10px;
+  }
+}
